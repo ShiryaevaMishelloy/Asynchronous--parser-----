@@ -1,4 +1,4 @@
-# kaspersky_test_task_intern2026
+# Asynchronous parser for dynamic web platforms
 
 Пайплайн сбора, классификации и анализа внешних источников.
 
